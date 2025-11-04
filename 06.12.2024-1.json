@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Riggs",
+    "age": 3,
+    "address": {
+        "street": "Tristan Radial",
+        "city": "Reyesmouth",
+        "state": "Georgia",
+        "zip": "31677"
+    },
+    "contact": {
+        "phone": "001-762-317-1163x302",
+        "servicePhone": "800209048"
+    },
+    "birthday": "2022-22-01",
+    "ip": "89.42.34.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss concern stage sound simply various.\nWhite phone truth style city. Set specific with opportunity unit share north yet.\nSuccess term before over. Fine identify hair help stock.",
+        "bio": "Enter affect community scene find people produce performance. Join pattern attorney stay they. Maybe any service manage significant behind."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
