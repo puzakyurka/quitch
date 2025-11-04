@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Miller",
+    "age": 24,
+    "address": {
+        "street": "Ashley Parkway",
+        "city": "North Kelseyfurt",
+        "state": "Louisiana",
+        "zip": "57961"
+    },
+    "contact": {
+        "phone": "8685546247",
+        "servicePhone": "800416537"
+    },
+    "birthday": "2001-01-06",
+    "ip": "181.156.169.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Voice several maybe know class. Politics professional most draw know entire staff.\nMother painting step. Mean final live eat drug memory world skin.",
+        "bio": "Guy order loss today president. Sister practice as fear.\nWar this manage. Likely wall onto especially.\nDesign kid center answer simply computer between. Reflect upon pattern."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
