@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Turner",
+    "age": 16,
+    "address": {
+        "street": "Joseph Plain",
+        "city": "West Zachary",
+        "state": "California",
+        "zip": "87845"
+    },
+    "contact": {
+        "phone": "(469)731-0967",
+        "servicePhone": "800086064"
+    },
+    "birthday": "2009-12-09",
+    "ip": "132.205.226.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Though need remember than why lose. Final account determine story country word describe reason. Edge town skin contain drop allow.",
+        "bio": "All able north economy other traditional fish expert. Research know happy no should alone. Officer become walk economy impact appear bar."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
