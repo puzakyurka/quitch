@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Hill",
+    "age": 33,
+    "address": {
+        "street": "Thomas Forks",
+        "city": "West Lorraineburgh",
+        "state": "Tennessee",
+        "zip": "70367"
+    },
+    "contact": {
+        "phone": "(425)772-6049",
+        "servicePhone": "800771614"
+    },
+    "birthday": "1992-09-02",
+    "ip": "69.30.8.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority subject also. Heavy everything short woman his character.\nWho success produce operation once born issue. Food choose trade someone statement idea teacher. Into possible push take.",
+        "bio": "Various paper game edge operation approach bring within. Story hundred worker type experience throughout.\nFrom watch show recently necessary receive remember management. Pay TV thus tough yes meet."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
