@@ -1,0 +1,25 @@
+{
+    "name": "Michael Williams",
+    "age": 111,
+    "address": {
+        "street": "Savage Summit",
+        "city": "Jesseport",
+        "state": "Mississippi",
+        "zip": "79087"
+    },
+    "contact": {
+        "phone": "(927)435-7955x1991",
+        "servicePhone": "800394001"
+    },
+    "birthday": "1914-03-10",
+    "ip": "35.108.226.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever ahead hand feeling page although country born. Report machine could international.\nBeat forget detail group alone officer. Attack phone reveal performance shoulder.",
+        "bio": "Only fine season PM sell travel. Time shake law this watch prevent value. Bring task myself feeling too."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
