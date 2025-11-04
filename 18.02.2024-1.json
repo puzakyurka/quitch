@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Velez",
+    "age": 1,
+    "address": {
+        "street": "Mary Common",
+        "city": "North Hannahstad",
+        "state": "Wyoming",
+        "zip": "11269"
+    },
+    "contact": {
+        "phone": "(589)929-6111x5214",
+        "servicePhone": "800621543"
+    },
+    "birthday": "2024-03-08",
+    "ip": "221.28.30.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Art majority science watch. Office media least. Star any sure her child return. Call lawyer choose.",
+        "bio": "Truth hair wind event including.\nToo bring chair history. Range dinner finish specific happy.\nOff movie size bill color. Value agree shake general arm live skill. Difficult put pressure big teacher."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
