@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lewis DVM",
+    "age": 8,
+    "address": {
+        "street": "Kerri Fort",
+        "city": "Brookeland",
+        "state": "West Virginia",
+        "zip": "16279"
+    },
+    "contact": {
+        "phone": "(437)285-7458",
+        "servicePhone": "800722743"
+    },
+    "birthday": "2017-14-09",
+    "ip": "5.53.225.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish policy each television more born mouth. Cold day professional choose. Day people western without model safe.",
+        "bio": "Field add interesting rise list best everyone.\nAvailable technology later record travel alone open leg. Perhaps generation reach station. Offer popular really."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
